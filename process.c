@@ -155,7 +155,7 @@ int main(int argc, char *argv[]){
 	
 	long max_process = string_to_long(argv[2]);
 
-	limit_fork(50);
+	limit_fork(100);
 
 	FILE *fp = fopen(argv[1], "r");
 	if (fp == NULL){
