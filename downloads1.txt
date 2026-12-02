@@ -1,0 +1,2 @@
+download1 https://www.cnn.com
+download2 https://www.calpoly.edu 10
